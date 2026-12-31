@@ -56,7 +56,6 @@ class Himansu:
 
 </div>
 
-<!-- ==================== FEATURED PROJECTS ==================== -->
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:09090B,50:D4AF37,100:09090B&section=header" width="100%" />
 
 <details>
@@ -76,10 +75,7 @@ class Himansu:
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=himansu1211&show_icons=true&hide_border=true&bg_color=09090B&title_color=D4AF37&icon_color=F5F5F5&text_color=E4E4E7&ring_color=D4AF37" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=himansu1211&layout=compact&hide_border=true&bg_color=09090B&title_color=D4AF37&text_color=E4E4E7" alt="Top Languages" />
-
-<br/>
+  <br/>
 
 <img width="72%" src="https://streak-stats.demolab.com?user=himansu1211&hide_border=true&background=09090B&ring=D4AF37&fire=F5F5F5&currStreakLabel=D4AF37&sideLabels=D4AF37&dates=A1A1AA" alt="Contribution Streak" />
 
